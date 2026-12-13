@@ -1,4 +1,11 @@
 node_modules/
-.env
 dist/
 coverage/
+
+# Environment files hold secrets. Only the .env.example templates are committed.
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store

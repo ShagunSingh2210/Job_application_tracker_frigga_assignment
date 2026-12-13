@@ -1,0 +1,88 @@
+/*
+ * Design tokens: the single source of every colour, size and timing value.
+ * Components reference these variables and never hard-code raw values.
+ * Responsive breakpoint (CSS variables cannot be used in media queries): 720px.
+ */
+:root {
+  /* Colour: surfaces and text */
+  --color-bg: #f7f7f4;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f2f2ee;
+  --color-surface-muted: #f7f7f4;
+  --color-border: #e4e4de;
+  --color-text: #1b1b18;
+  --color-text-muted: #66665f;
+  --color-text-inverse: #ffffff;
+  --color-backdrop: rgba(27, 27, 24, 0.32);
+
+  /* Colour: brand accent */
+  --color-accent: #0f5c4d;
+  --color-accent-hover: #0b4a3e;
+  --color-focus: #0f5c4d;
+
+  /* Colour: feedback */
+  --color-danger: #b3362b;
+  --color-danger-hover: #952b22;
+
+  /* Colour: status dots (used for dots only, always next to a text label) */
+  --color-status-wishlist: #8a8a82;
+  --color-status-applied: #2f66d0;
+  --color-status-interview: #b7791f;
+  --color-status-offer: #1e7f4f;
+  --color-status-rejected: #b3362b;
+
+  /* Typography */
+  --font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 28px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --line-height-tight: 1.25;
+  --line-height-base: 1.5;
+
+  /* Spacing (multiples of 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Borders and radii */
+  --border-width: 1px;
+  --border: var(--border-width) solid var(--color-border);
+  --radius-control: 6px;
+  --radius-panel: 10px;
+  --radius-pill: 999px;
+
+  /* Elevation: the only shadow, reserved for the drawer and dialog */
+  --shadow-overlay: 0 8px 24px rgba(27, 27, 24, 0.08), 0 1px 2px rgba(27, 27, 24, 0.06);
+
+  /* Focus ring */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Component sizes */
+  --header-height: 56px;
+  --row-height: 56px;
+  --control-height: 36px;
+  --icon-size: 16px;
+  --status-dot-size: 8px;
+  --drawer-width: 440px;
+  --dialog-width: 400px;
+  --content-max-width: 1120px;
+}
