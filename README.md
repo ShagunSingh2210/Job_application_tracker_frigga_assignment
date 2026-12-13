@@ -235,14 +235,12 @@ Full details: [docs/TESTING.md](docs/TESTING.md).
 
 ## Screenshots
 
-> _Placeholder: add screenshots here._
+<img width="342" height="251" alt="stats" src="https://github.com/user-attachments/assets/c19733b6-390c-4f0b-a593-237bb19b46da" />
 
-| View | Screenshot |
-| --- | --- |
-| Desktop list with stats | _add image_ |
-| Add or edit drawer with validation | _add image_ |
-| Delete confirmation | _add image_ |
-| Phone width (stacked cards) | _add image_ |
+<img width="342" height="273" alt="search" src="https://github.com/user-attachments/assets/89e9c6c9-c8a2-49fb-ade9-8cb0e060dc8d" />
+
+<img width="341" height="396" alt="add_application" src="https://github.com/user-attachments/assets/9dc29c71-b77a-44e0-ba07-61fc7a70549d" />
+
 
 ## AI development experience
 
