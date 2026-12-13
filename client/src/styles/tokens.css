@@ -10,6 +10,7 @@
   --color-surface-hover: #f2f2ee;
   --color-surface-muted: #f7f7f4;
   --color-border: #e4e4de;
+  --color-border-strong: #cfcfc7;
   --color-text: #1b1b18;
   --color-text-muted: #66665f;
   --color-text-inverse: #ffffff;
@@ -76,13 +77,31 @@
   --duration-base: 180ms;
   --ease-out: cubic-bezier(0.2, 0, 0, 1);
 
+  /* Opacity */
+  --opacity-disabled: 0.6;
+
   /* Component sizes */
   --header-height: 56px;
   --row-height: 56px;
   --control-height: 36px;
+  --control-height-sm: 28px;
   --icon-size: 16px;
   --status-dot-size: 8px;
   --drawer-width: 440px;
   --dialog-width: 400px;
+  --menu-width: 200px;
+  --search-width: 320px;
+  --textarea-min-height: 112px;
+  --skeleton-line-height: 12px;
   --content-max-width: 1120px;
+
+  /* Table column widths (the first column takes the remaining space) */
+  --col-status-width: 152px;
+  --col-date-width: 128px;
+  --col-updated-width: 144px;
+  --col-actions-width: 56px;
+
+  /* Stacking order */
+  --z-menu: 10;
+  --z-toast: 20;
 }
