@@ -1,0 +1,35 @@
+.skeleton {
+  display: block;
+  height: var(--skeleton-line-height);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-hover);
+  animation: skeleton-pulse var(--duration-pulse) var(--ease-out) infinite alternate;
+}
+
+.skeleton--title {
+  width: 60%;
+}
+
+.skeleton--subtitle {
+  width: 40%;
+  margin-top: var(--space-2);
+}
+
+.skeleton--short {
+  width: 70%;
+}
+
+@keyframes skeleton-pulse {
+  to {
+    background: var(--color-border);
+  }
+}
+
+@media (max-width: 720px) {
+  .skeleton-row {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    border-bottom: var(--border);
+  }
+}

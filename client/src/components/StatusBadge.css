@@ -1,0 +1,36 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-md);
+  white-space: nowrap;
+}
+
+/* The dot is reused by the stats strip and the status filter. */
+.status-dot {
+  display: inline-block;
+  width: var(--status-dot-size);
+  height: var(--status-dot-size);
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+.status-dot--wishlist {
+  background: var(--color-status-wishlist);
+}
+
+.status-dot--applied {
+  background: var(--color-status-applied);
+}
+
+.status-dot--interview {
+  background: var(--color-status-interview);
+}
+
+.status-dot--offer {
+  background: var(--color-status-offer);
+}
+
+.status-dot--rejected {
+  background: var(--color-status-rejected);
+}

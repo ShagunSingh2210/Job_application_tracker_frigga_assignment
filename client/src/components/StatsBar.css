@@ -1,0 +1,59 @@
+/* The 1px gaps show the border-coloured background, drawing dividers between cells
+   at any column count without doubled borders. */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--border-width);
+  margin: 0;
+  border: var(--border);
+  border-radius: var(--radius-panel);
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.stats__cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-surface);
+}
+
+.stats__label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.stats__value {
+  margin: 0;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+}
+
+.stats__hint {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+@media (max-width: 720px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats__cell:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .stats__cell {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .stats__value {
+    font-size: var(--font-size-xl);
+  }
+}

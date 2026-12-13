@@ -1,0 +1,18 @@
+.error-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-width) solid var(--color-danger);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+}
+
+.error-banner > .lucide {
+  color: var(--color-danger);
+}
+
+.error-banner__message {
+  flex: 1;
+  font-size: var(--font-size-md);
+}
