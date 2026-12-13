@@ -5,14 +5,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5173,
-    // In development, the browser calls /api on the Vite server, which forwards it to Express.
-    // This keeps the browser on one origin, so no CORS setup is needed locally.
+    // In development the browser calls /api on the Vite server, which forwards it to Express.
+    // The browser only ever talks to one origin, so no CORS setup is needed locally.
     proxy: {
       '/api': 'http://localhost:5000',
     },
-  },
-  test: {
-    environment: 'jsdom',
-    setupFiles: './src/test/setup.js',
   },
 });

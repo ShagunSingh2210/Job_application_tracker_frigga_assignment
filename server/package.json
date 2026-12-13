@@ -10,11 +10,16 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "test": "jest --runInBand",
-    "seed": "node scripts/seed.js"
+    "test": "jest --runInBand --forceExit",
+    "seed": "node scripts/seed.js",
+    "smoke": "node scripts/smoke.js"
   },
   "jest": {
-    "testEnvironment": "node"
+    "testEnvironment": "node",
+    "setupFilesAfterEnv": [
+      "<rootDir>/tests/setup.js"
+    ],
+    "testTimeout": 20000
   },
   "dependencies": {
     "cors": "^2.8.6",
