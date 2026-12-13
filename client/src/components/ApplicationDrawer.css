@@ -1,0 +1,66 @@
+.drawer {
+  /* Override the browser's centred dialog position: pin to the right edge, full height. */
+  inset: 0 0 0 auto;
+  width: var(--drawer-width);
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-left: var(--border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-overlay);
+}
+
+.drawer[open] {
+  animation: drawer-in var(--duration-base) var(--ease-out);
+}
+
+.drawer::backdrop {
+  background: var(--color-backdrop);
+}
+
+.drawer[open]::backdrop {
+  animation: backdrop-in var(--duration-base) var(--ease-out);
+}
+
+.drawer__panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  height: var(--header-height);
+  padding: 0 var(--space-4) 0 var(--space-6);
+  border-bottom: var(--border);
+}
+
+.drawer__title {
+  font-size: var(--font-size-lg);
+}
+
+@keyframes drawer-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--space-6));
+  }
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .drawer__header {
+    padding-left: var(--space-4);
+  }
+}
