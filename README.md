@@ -244,4 +244,4 @@ Full details: [docs/TESTING.md](docs/TESTING.md).
 
 ## AI development experience
 
-> _Placeholder: to be written by the author._
+I built this project with AI assistance and reviewed everything myself. An AI coding assistant generated the initial structure of the API and interface from a specification I wrote. I then ran the application against MongoDB Atlas, executed the test suite, read the code file by file.
